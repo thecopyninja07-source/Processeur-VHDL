@@ -17,7 +17,7 @@ description VHDL des blocs de base (multiplexeurs, additionneurs, ALU, soustract
 | Élément | Détail |
 |---|---|
 | Titre | Modélisation et implémentation d'un processeur (CPU) en VHDL sur carte FPGA |
-| Auteur | Bahri Mohammed Chadi |
+| Auteur | Bahri Mohamed Chadhi |
 | Encadrement | Mme Asma Ben Ammar |
 | Établissement | École Polytechnique Internationale |
 | Langue | Français |
@@ -156,6 +156,7 @@ libreoffice report/Modelisation_et_Implementation_Processeur_VHDL.docx
 
 ## Auteur
 
-**Chadi Bahri**
+**Bahri Mohamed Chadhi**
 GitHub : [@thecopyninja07-source](https://github.com/thecopyninja07-source)
+LinkedIn : [Bahri Mohamed Chadhi](https://www.linkedin.com/in/bahri-mohamed-chadhi/)
 Email : chadibahri44@gmail.com
